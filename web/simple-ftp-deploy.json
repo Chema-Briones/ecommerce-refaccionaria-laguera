@@ -1,0 +1,14 @@
+{
+    "host": "ftp.refaccionarialaguera.com",
+    "port": 21,
+    "username": "escomerce@refaccionarialaguera.com",
+    "password": "98956Da/",
+    "rootDirectory": "/refaccionarialaguera.com/public_html",
+    "ignoredFilenames": ["example.py", "anotherFilename.json"],
+    "ignoredExtensions": [".ignore", ".txt"],
+    "ignoredFolders": ["ignore", "IGNORE"],
+    "sessionCacheEnabled": true,
+    "reuseSessions": true,
+    "connectionTimeout": 600,
+    "passive": true
+}

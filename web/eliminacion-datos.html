@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminación de Datos de Usuario - Refaccionaria La Güera</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .header-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 1.05em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .intro {
+            background: #fff3cd;
+            padding: 25px;
+            border-left: 4px solid #ffc107;
+            margin-bottom: 40px;
+            border-radius: 6px;
+        }
+        
+        .intro p {
+            margin: 0;
+            color: #856404;
+            font-size: 1.05em;
+        }
+        
+        .intro strong {
+            color: #664d03;
+        }
+        
+        .section-title {
+            color: #e74c3c;
+            font-size: 1.6em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e9ecef;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .section-title::before {
+            content: '🗑️';
+            font-size: 1.2em;
+        }
+        
+        .proceso {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+            padding: 35px;
+            border-radius: 12px;
+            border: 2px solid #e74c3c;
+            margin: 30px 0;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.1);
+        }
+        
+        .proceso h2 {
+            color: #c0392b;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .proceso > p {
+            margin-bottom: 25px;
+            color: #495057;
+            text-align: justify;
+        }
+        
+        .steps {
+            counter-reset: step-counter;
+            list-style: none;
+        }
+        
+        .steps li {
+            counter-increment: step-counter;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            position: relative;
+            padding-left: 80px;
+        }
+        
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            box-shadow: 0 3px 10px rgba(231, 76, 60, 0.3);
+        }
+        
+        .steps li strong {
+            display: block;
+            color: #e74c3c;
+            font-size: 1.15em;
+            margin-bottom: 10px;
+        }
+        
+        .steps li p {
+            margin: 8px 0;
+            color: #495057;
+        }
+        
+        .email-box {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 6px;
+            border: 2px dashed #e74c3c;
+            margin: 12px 0;
+            display: inline-block;
+        }
+        
+        .email-box a {
+            color: #e74c3c;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s;
+        }
+        
+        .email-box a:hover {
+            color: #c0392b;
+            text-decoration: underline;
+        }
+        
+        .code-box {
+            background: #f8f9fa;
+            padding: 12px 18px;
+            border-radius: 6px;
+            border-left: 4px solid #e74c3c;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+            color: #c0392b;
+            margin: 12px 0;
+            font-weight: 600;
+        }
+        
+        .info-box {
+            background: #d1ecf1;
+            padding: 20px;
+            border-left: 4px solid #17a2b8;
+            border-radius: 6px;
+            margin: 30px 0;
+        }
+        
+        .info-box strong {
+            color: #0c5460;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        
+        .info-box p {
+            color: #0c5460;
+            margin: 0;
+        }
+        
+        .warning-box {
+            background: #f8d7da;
+            padding: 20px;
+            border-left: 4px solid #dc3545;
+            border-radius: 6px;
+            margin: 30px 0;
+        }
+        
+        .warning-box strong {
+            color: #721c24;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        
+        .warning-box p {
+            color: #721c24;
+            margin: 0;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #6c757d;
+            font-size: 0.9em;
+            border-top: 1px solid #e9ecef;
+            background: #f8f9fa;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 35px;
+            border-radius: 8px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .contact-section h3 {
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        
+        .contact-section p {
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .btn-email {
+            display: inline-block;
+            background: white;
+            color: #e74c3c;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-email:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 25px;
+            }
+            
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .content {
+                padding: 30px 25px;
+            }
+            
+            .steps li {
+                padding-left: 70px;
+            }
+            
+            .steps li::before {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">🔒</div>
+            <h1>Eliminación de Datos de Usuario</h1>
+            <p>Tu privacidad es importante para nosotros</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro">
+                <p><strong>Derecho a la Eliminación:</strong> Si deseas eliminar de forma permanente la información de tu cuenta obtenida a través de Facebook (Meta) en Refaccionaria La Güera, sigue el proceso detallado a continuación.</p>
+            </div>
+            
+            <h2 class="section-title">Proceso de Eliminación de Datos</h2>
+            
+            <div class="proceso">
+                <h2>Solicitud por Correo Electrónico</h2>
+                <p>Debido a que el acceso y la manipulación de la base de datos están restringidos al administrador de la plataforma, la única forma de garantizar la eliminación completa y segura de tu usuario y datos asociados es mediante una solicitud directa.</p>
+                
+                <ol class="steps">
+                    <li>
+                        <strong>Envía tu Solicitud</strong>
+                        <p>Envía un correo electrónico a cualquiera de las siguientes direcciones:</p>
+                        <div class="email-box">
+                            <a href="mailto:gordilloariasdoloresmargeni@gmail.com">gordilloariasdoloresmargeni@gmail.com</a>
+                        </div>
+                        <div class="email-box">
+                            <a href="mailto:delmarbb22@gmail.com">delmarbb22@gmail.com</a>
+                        </div>
+                    </li>
+                    
+                    <li>
+                        <strong>Asunto del Correo</strong>
+                        <p>Utiliza el siguiente asunto para que tu solicitud sea procesada de manera prioritaria:</p>
+                        <div class="code-box">
+                            SOLICITUD DE ELIMINACIÓN DE DATOS DE USUARIO
+                        </div>
+                    </li>
+                    
+                    <li>
+                        <strong>Información Requerida</strong>
+                        <p>En el cuerpo del correo, incluye la siguiente información:</p>
+                        <ul style="margin-top: 12px; color: #495057;">
+                            <li style="margin: 8px 0;">✓ Nombre completo asociado a tu cuenta</li>
+                            <li style="margin: 8px 0;">✓ Correo electrónico vinculado con Facebook</li>
+                            <li style="margin: 8px 0;">✓ Confirmación explícita de que deseas eliminar todos tus datos</li>
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <strong>Confirmación y Tiempo de Respuesta</strong>
+                        <p>Una vez recibida tu solicitud, el administrador procederá con la eliminación manual de tu registro y todos los datos asociados.</p>
+                        <p style="margin-top: 12px;"><strong>Plazo máximo:</strong> 72 horas hábiles</p>
+                        <p>Recibirás un correo de confirmación una vez completado el proceso.</p>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="info-box">
+                <strong>📋 Datos que serán eliminados:</strong>
+                <p>Al completar este proceso, toda tu información personal será eliminada permanentemente de nuestra base de datos, incluyendo: nombre completo, dirección de correo electrónico, ID de usuario de Facebook, y cualquier dato relacionado con tu actividad en la plataforma.</p>
+            </div>
+            
+            <div class="warning-box">
+                <strong>⚠️ Importante:</strong>
+                <p>Esta acción es irreversible. Una vez eliminados tus datos, no podrás recuperar tu cuenta ni la información asociada. Si deseas volver a utilizar nuestros servicios en el futuro, deberás crear una nueva cuenta.</p>
+            </div>
+            
+            <div class="contact-section">
+                <h3>¿Necesitas ayuda?</h3>
+                <p>Si tienes alguna pregunta sobre el proceso de eliminación de datos o necesitas asistencia, no dudes en contactarnos.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 25px;">
+                    <div style="flex: 1; min-width: 250px; max-width: 400px;">
+                        <p style="margin-bottom: 12px; font-size: 1.1em; font-weight: 600;">Dolores Margeni - Administrador</p>
+                        <a href="mailto:gordilloariasdoloresmargeni@gmail.com" class="btn-email">Contactar</a>
+                    </div>
+                    <div style="flex: 1; min-width: 250px; max-width: 400px;">
+                        <p style="margin-bottom: 12px; font-size: 1.1em; font-weight: 600;">Delmar Briones - Administrador</p>
+                        <a href="mailto:delmarbb22@gmail.com" class="btn-email">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Refaccionaria La Güera. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.85em;">Comprometidos con tu privacidad y seguridad de datos</p>
+        </div>
+    </div>
+</body>
+</html>

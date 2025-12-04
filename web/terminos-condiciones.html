@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones - Refaccionaria La Güera</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .header-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .fecha {
+            font-size: 0.95em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .intro {
+            background: #e3f2fd;
+            padding: 25px;
+            border-left: 4px solid #2196f3;
+            margin-bottom: 40px;
+            border-radius: 6px;
+        }
+        
+        .intro p {
+            margin: 0;
+            color: #1565c0;
+            font-size: 1.05em;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #3498db;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e9ecef;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .section h2::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #3498db;
+            border-radius: 50%;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #495057;
+            text-align: justify;
+        }
+        
+        .section ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .section ul li {
+            padding: 12px 0 12px 30px;
+            position: relative;
+            color: #495057;
+        }
+        
+        .section ul li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-weight: bold;
+            font-size: 1.5em;
+            line-height: 1;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            padding: 20px;
+            border-left: 4px solid #ffc107;
+            border-radius: 6px;
+            margin: 30px 0;
+        }
+        
+        .warning-box strong {
+            color: #856404;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        
+        .warning-box p {
+            color: #856404;
+            margin: 0;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .contact-box h3 {
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        
+        .contact-box p {
+            margin-bottom: 10px;
+        }
+        
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+            padding-bottom: 2px;
+            transition: border-color 0.3s;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        
+        .contact-box a:hover {
+            border-color: white;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #6c757d;
+            font-size: 0.9em;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 25px;
+            }
+            
+            .header h1 {
+                font-size: 1.6em;
+            }
+            
+            .content {
+                padding: 30px 25px;
+            }
+            
+            .section h2 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">📜</div>
+            <h1>Términos y Condiciones de Uso</h1>
+            <p class="fecha">Última actualización: 20 de noviembre de 2025</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro">
+                <p><strong>Bienvenido a Refaccionaria La Güera.</strong> Al acceder y utilizar nuestra plataforma, aceptas cumplir con estos Términos y Condiciones. Por favor, léelos cuidadosamente antes de usar nuestros servicios.</p>
+            </div>
+            
+            <div class="section">
+                <h2>1. Aceptación de los Términos</h2>
+                <p>Al registrarte, acceder o utilizar cualquier servicio de <span class="highlight">Refaccionaria La Güera</span>, confirmas que has leído, entendido y aceptado estos Términos y Condiciones, así como nuestra Política de Privacidad.</p>
+                <p>Si no estás de acuerdo con alguna parte de estos términos, no debes utilizar nuestros servicios.</p>
+            </div>
+            
+            <div class="section">
+                <h2>2. Descripción del Servicio</h2>
+                <p>Refaccionaria La Güera es una plataforma web que ofrece servicios relacionados con la venta y distribución de refacciones automotrices. Nuestros servicios incluyen:</p>
+                <ul>
+                    <li>Catálogo de productos y refacciones automotrices</li>
+                    <li>Sistema de cotización y pedidos en línea</li>
+                    <li>Información sobre disponibilidad de productos</li>
+                    <li>Servicios de atención al cliente</li>
+                </ul>
+                <p>Nos reservamos el derecho de modificar, suspender o descontinuar cualquier aspecto de nuestros servicios en cualquier momento sin previo aviso.</p>
+            </div>
+            
+            <div class="section">
+                <h2>3. Registro y Cuenta de Usuario</h2>
+                <p>Para acceder a ciertas funcionalidades de nuestra plataforma, es necesario crear una cuenta mediante el sistema de autenticación de Facebook (Meta).</p>
+                <p><strong>Como usuario, te comprometes a:</strong></p>
+                <ul>
+                    <li>Proporcionar información veraz y actualizada durante el registro</li>
+                    <li>Mantener la confidencialidad de tu cuenta</li>
+                    <li>Notificarnos inmediatamente sobre cualquier uso no autorizado de tu cuenta</li>
+                    <li>No compartir tu cuenta con terceros</li>
+                    <li>Ser responsable de todas las actividades realizadas bajo tu cuenta</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>4. Uso Apropiado de la Plataforma</h2>
+                <p>Al utilizar nuestros servicios, aceptas NO:</p>
+                <ul>
+                    <li>Utilizar la plataforma para fines ilegales o no autorizados</li>
+                    <li>Intentar obtener acceso no autorizado a sistemas o redes</li>
+                    <li>Interferir con el funcionamiento normal de la plataforma</li>
+                    <li>Transmitir virus, malware o código malicioso</li>
+                    <li>Publicar contenido ofensivo, difamatorio o inapropiado</li>
+                    <li>Realizar ingeniería inversa, copiar o modificar el software de la plataforma</li>
+                    <li>Usar robots, scrapers o herramientas automatizadas sin autorización</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>5. Propiedad Intelectual</h2>
+                <p>Todo el contenido de la plataforma, incluyendo pero no limitado a textos, gráficos, logotipos, imágenes, software y código, es propiedad de Refaccionaria La Güera o de sus proveedores de contenido y está protegido por las leyes de propiedad intelectual.</p>
+                <p>No está permitido copiar, reproducir, distribuir, modificar o crear trabajos derivados del contenido sin autorización expresa por escrito.</p>
+            </div>
+            
+            <div class="section">
+                <h2>6. Precios y Disponibilidad</h2>
+                <p>Los precios de los productos mostrados en la plataforma están sujetos a cambios sin previo aviso. Nos esforzamos por mantener información precisa sobre disponibilidad y precios, pero no garantizamos que toda la información sea completamente exacta o esté actualizada en tiempo real.</p>
+                <p>Nos reservamos el derecho de rechazar o cancelar pedidos en casos de errores de precios, falta de disponibilidad o por cualquier otra razón justificada.</p>
+            </div>
+            
+            <div class="section">
+                <h2>7. Pedidos y Transacciones</h2>
+                <p>Al realizar un pedido a través de nuestra plataforma:</p>
+                <ul>
+                    <li>Confirmas que la información proporcionada es correcta y completa</li>
+                    <li>Autorizas la transacción y el cargo correspondiente</li>
+                    <li>Aceptas los términos de entrega y devolución aplicables</li>
+                    <li>Entiendes que los pedidos están sujetos a confirmación de disponibilidad</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>8. Limitación de Responsabilidad</h2>
+                <p>Refaccionaria La Güera no será responsable de:</p>
+                <ul>
+                    <li>Daños directos, indirectos, incidentales o consecuentes derivados del uso de la plataforma</li>
+                    <li>Interrupciones del servicio, errores técnicos o pérdida de datos</li>
+                    <li>Contenido de terceros o enlaces externos</li>
+                    <li>Decisiones tomadas basándose en la información proporcionada en la plataforma</li>
+                </ul>
+                <p>Nuestra responsabilidad máxima estará limitada al monto pagado por el producto o servicio en cuestión.</p>
+            </div>
+            
+            <div class="section">
+                <h2>9. Garantías</h2>
+                <p>Los productos están sujetos a las garantías del fabricante según corresponda. Refaccionaria La Güera actúa como distribuidor y facilitará el proceso de garantía cuando sea aplicable.</p>
+                <p>La plataforma se proporciona "tal cual" sin garantías de ningún tipo, expresas o implícitas, incluyendo pero no limitado a garantías de comerciabilidad o idoneidad para un propósito particular.</p>
+            </div>
+            
+            <div class="section">
+                <h2>10. Privacidad y Protección de Datos</h2>
+                <p>El manejo de tu información personal está regido por nuestra Política de Privacidad, la cual forma parte integral de estos Términos y Condiciones. Te recomendamos leerla detenidamente.</p>
+                <p>Al usar nuestros servicios, consientes el procesamiento de tus datos según lo descrito en nuestra Política de Privacidad.</p>
+            </div>
+            
+            <div class="section">
+                <h2>11. Suspensión y Terminación</h2>
+                <p>Nos reservamos el derecho de suspender o terminar tu acceso a la plataforma en cualquier momento, sin previo aviso, si:</p>
+                <ul>
+                    <li>Violas estos Términos y Condiciones</li>
+                    <li>Tu conducta es perjudicial para otros usuarios o para la plataforma</li>
+                    <li>Lo consideramos necesario por razones legales o de seguridad</li>
+                </ul>
+                <p>También puedes solicitar la eliminación de tu cuenta en cualquier momento siguiendo el proceso establecido en nuestra política de privacidad.</p>
+            </div>
+            
+            <div class="section">
+                <h2>12. Modificaciones a los Términos</h2>
+                <p>Nos reservamos el derecho de modificar estos Términos y Condiciones en cualquier momento. Los cambios entrarán en vigor inmediatamente después de su publicación en la plataforma.</p>
+                <p>Es tu responsabilidad revisar periódicamente estos términos. El uso continuado de la plataforma después de la publicación de cambios constituye tu aceptación de los mismos.</p>
+            </div>
+            
+            <div class="section">
+                <h2>13. Ley Aplicable y Jurisdicción</h2>
+                <p>Estos Términos y Condiciones se rigen por las leyes de los Estados Unidos Mexicanos. Cualquier disputa relacionada con estos términos será resuelta en los tribunales competentes de México.</p>
+            </div>
+            
+            <div class="section">
+                <h2>14. Divisibilidad</h2>
+                <p>Si alguna disposición de estos Términos y Condiciones se considera inválida o inaplicable, dicha disposición será eliminada o limitada en la medida mínima necesaria, y las disposiciones restantes continuarán en pleno vigor y efecto.</p>
+            </div>
+            
+            <div class="warning-box">
+                <strong>⚠️ Nota Importante:</strong>
+                <p>Al hacer clic en "Acepto los términos y condiciones" durante el registro, confirmas que has leído, comprendido y aceptado todos los términos aquí establecidos. Si tienes dudas, por favor contáctanos antes de continuar.</p>
+            </div>
+            
+            <div class="contact-box">
+                <h3>¿Preguntas sobre estos términos?</h3>
+                <p>Si tienes alguna duda o consulta sobre estos Términos y Condiciones, contáctanos:</p>
+                <p style="margin-top: 15px;">
+                    <a href="mailto:gordilloariasdoloresmargeni@gmail.com">gordilloariasdoloresmargeni@gmail.com</a>
+                </p>
+                <p>
+                    <a href="mailto:delmarbb22@gmail.com">delmarbb22@gmail.com</a>
+                </p>
+            </div>
+            
+            <div class="footer">
+                <p>&copy; 2025 Refaccionaria La Güera. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
